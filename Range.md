@@ -8,8 +8,11 @@ Ranges are inclusive i.e includes its start and end, example [1,10] includes the
 
 You should avoid using the constructor of TimeRangeSeries, It's always safter to use union or other appropriate operations.
 
-In most cases, you will not need to use the constructor but if you need to, you should know the fallowing :- 
+In most cases, you will not need to use the constructor but if you need to, you should know the fallowing : 
+
 To create a TimeRangeSeries you need to give it a "simple" list of TimeRange objects. "simple" means that the list does not containt intersecting TimeRanges or no touching timeRanges for example, timeRanges like [1,5],[6,10] should be [1,10] because [1,5]U[6,10] includes exactly everypoint from 1 to 10.
+
+The better option is using the `Range.union(Collection<Range>)` just make a list of the ranges, choose any range and call its union with the list. This will give you the union without actually calling TimeRangeSeries constructor.
 
 --------------
 
