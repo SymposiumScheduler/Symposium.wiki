@@ -13,11 +13,11 @@ To create a TimeRangeSeries you need to give it a "simple" list of TimeRange obj
 
 --------------
 
-AbsoluteTime
+**AbsoluteTime**
 
 an int that donates minute count from midnight of day 0. int is more than enough to donate minutes, it gives us about 4000 years.
 
-NormalTime
+**NormalTime**
 
 is any string of the format
 
